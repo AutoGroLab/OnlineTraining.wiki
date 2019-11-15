@@ -16,13 +16,13 @@
 
 # Automation training. Level 1. Module 2 [Java]
 
-* [C#. Fundamentals](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C1.-C%23.-Fundamentals)
-* [C#. Collections](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C2.-C%23.-Collections)
-* [C#. Classes](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C3.-C%23.-Classes)
-* [C#. Error & Exceptions](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C4.-C%23.-Error-&-Exceptions)
-* [C#. I/O](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C5.-C%23.-I-O)
-* [C#. Threads](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C6.-C%23.-Threads)
-* [Maven](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C6.-C%23.-Threads)
+* [Java. Fundamentals](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J1.-Java-Fundamentals)
+* [Java. Collections](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J2.-Java.-Collections)
+* [Java. Classes](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J3.--Java.-Classes)
+* [Java. Error & Exceptions](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J4.-Java.-Error-&-Exceptions)
+* [Java. I/O](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J5.-Java.-I-O)
+* [Java. Threads](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J6.-Java.-Threads)
+* [Maven](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J7.-Maven)
 # Automation training. Level 1. Module 3
 * [Webdriver](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C5.-C%23.-I-O)
 * [CI with Jenkins](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C6.-C%23.-Threads)
