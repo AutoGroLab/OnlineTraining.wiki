@@ -14,9 +14,6 @@
 * [C#. I/O](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C5.-C%23.-I-O)
 * [C#. Threads](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C6.-C%23.-Threads)
 
-
-.....
-
 # Automation training. Level 1. Module 2 [Java]
 
 ....
