@@ -5,7 +5,6 @@
 * [Object-Oriented Programming](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M1T4.-Object-Oriented-Programming)
 * [Clean Code](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M1T5.-Clean-Code)
 
-
 # Automation training. Level 1. Module 2 [C#] 
 * [C#. Fundamentals](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C1.-C%23.-Fundamentals)
 * [C#. Collections](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C2.-C%23.-Collections)
