@@ -7,6 +7,12 @@
 
 
 # Automation training. Level 1. Module 2 [C#] 
+* [C#. Fundamentals](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C1.-C%23.-Fundamentals)
+* [C#. Collections](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C2.-C%23.-Collections)
+* [C#. Classes](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C3.-C%23.-Classes)
+* [C#. Error & Exceptions](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C4.-C%23.-Error-&-Exceptions)
+* [C#. I/O](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C5.-C%23.-I-O)
+* [C#. Threads](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C6.-C%23.-Threads)
 
 
 .....
