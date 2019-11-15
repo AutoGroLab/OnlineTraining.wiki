@@ -24,7 +24,7 @@
 * [Java. Threads](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J6.-Java.-Threads)
 * [Maven](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2J7.-Maven)
 # Automation training. Level 1. Module 3
-* [Webdriver](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C5.-C%23.-I-O)
-* [CI with Jenkins](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M2C6.-C%23.-Threads)
+* [Webdriver](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M3A1.-Webdriver)
+* [CI with Jenkins](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M3A2.-CI-with-Jenkins)
 
 
