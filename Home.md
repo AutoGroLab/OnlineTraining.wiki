@@ -12,3 +12,8 @@ Module 3 - required
 
 Contact email for all organization questions: 
 OrgAutomationGrodno@epam.com
+
+# To continue learning automation:
+1. Attach link to github repository and close all training modules in Level 1.
+1. Fill Microsoft Form.
+1. Wait until you get contacted for a technical interview or received recommendations.
