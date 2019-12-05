@@ -28,3 +28,7 @@
 * [CI with Jenkins](https://github.com/AutoGroLab/OnlineTraining/wiki/L1M3A2.-CI-with-Jenkins)
 
 
+# To continue learning automation:
+1. Attach link to github repository and close all training modules in Level 1.
+1. Fill [Microsoft Form](https://forms.office.com/Pages/ResponsePage.aspx?id=0HIbtJ9OJkyKaflJ82fJHduAuA0DyyBLkAdREgV3HVRUMU1TSlZISUtDSzFJMzJJM1BYNEhBOFRDQi4u).
+1. Wait until you get contacted for a technical interview or received recommendations.
